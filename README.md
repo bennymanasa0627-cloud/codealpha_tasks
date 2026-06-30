@@ -1,35 +1,27 @@
-# Iris Flower Classification using Machine Learning
+# Sales Prediction using Python
 
 ## Project Description
-This project uses Machine Learning to classify Iris flowers into three species:
-- Iris Setosa
-- Iris Versicolor
-- Iris Virginica
+This project predicts sales based on advertising expenditure on TV, Radio, and Newspaper using Machine Learning.
 
 ## Technologies Used
 - Python
 - Pandas
-- NumPy
-- Matplotlib
-- Seaborn
 - Scikit-Learn
 
 ## Algorithm Used
-Random Forest Classifier
+- Linear Regression
 
 ## Project Workflow
 1. Import libraries
-2. Load Iris dataset
-3. Convert dataset into DataFrame
-4. Visualize the data
-5. Split training and testing data
-6. Train Random Forest model
-7. Predict flower species
-8. Calculate accuracy
-9. Generate confusion matrix and classification report
+2. Load dataset
+3. Select features and target variable
+4. Split the dataset
+5. Train the Linear Regression model
+6. Predict sales
+7. Calculate R2 score
 
 ## Result
-The model achieved an accuracy of approximately 96% to 100%.
+The model successfully predicts sales with good accuracy.
 
 ## Conclusion
-The Random Forest Classifier successfully classified the Iris flowers with high accuracy.
+Linear Regression is effective for predicting sales based on advertising expenditure.
